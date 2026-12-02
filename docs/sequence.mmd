@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor Visitor
+    participant Navbar as Navbar.tsx
+    participant I18n as LanguageProvider (i18n.tsx)
+    participant LS as localStorage
+    participant DOM as Document HTML
+    participant UI as Page Sections (Hero, Education, etc.)
+
+    Visitor->>Navbar: Clicks language button (KZ / RU / EN)
+    Navbar->>I18n: setLang('kk' | 'ru' | 'en')
+    I18n->>LS: setItem('lang', selectedLang)
+    I18n->>DOM: document.documentElement.lang = htmlLang
+    I18n-->>UI: Provides updated translations object (t)
+    UI-->>Visitor: Re-renders all sections in selected language
