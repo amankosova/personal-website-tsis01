@@ -3,7 +3,7 @@
 Personal portfolio website built with React, TypeScript, Vite, and Tailwind CSS via a vibe-coding workflow for Software Engineering (TSIS #01).
 
 - **Author:** Dilyara Amankossova (Information Systems, 3rd year, KBTU)
-- **Live Website URL:** *(Add InfinityFree HTTPS URL after deployment)*
+- **Live Website URL:** *https://dilyara-portfolio.free.nf*
 
 ## Features & Localization
 - **Languages:** Kazakh (`kk`), Russian (`ru`), and English (`en`) with dynamic `<html lang="...">` updates, `localStorage` language persistence, and UTF-8 encoding.
